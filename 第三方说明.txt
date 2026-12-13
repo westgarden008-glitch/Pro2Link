@@ -1,0 +1,22 @@
+﻿第三方资料和许可说明
+
+为便于查阅，licenses 文件夹收录了开发时参考的以下项目的许可文本，保留原作者声明。相关许可仅适用于各自涵盖的材料，不代表本助手整体按 MIT 许可证发布，也不表示原作者为本助手提供支持。
+
+• Switch2BTLink — 蓝牙广播、初始化及手柄数据格式
+  https://github.com/KumuIi/Switch2BTLink
+  licenses/Switch2BTLink.txt
+• Switch 2 Pro Manager — 蓝牙服务和震动数据格式
+  https://github.com/jony25/switch2-pro-controller-windows
+  licenses/Switch2ProManager.txt
+• ViGEmClient — 虚拟手柄接口与震动通知结构。附项目许可及参考接口文件的版权声明。
+  https://github.com/nefarius/ViGEmClient
+  licenses/ViGEmClient.txt
+  licenses/ViGEmClient-BusShared.txt
+  licenses/ViGEmClient-Source.txt
+
+其他协议资料
+• https://github.com/Nadeflore/switch2-controllers
+• https://github.com/ndeadly/switch2_controller_research
+• https://github.com/libsdl-org/SDL/blob/main/src/joystick/hidapi/SDL_hidapi_switch2.c
+
+本包不分发以上项目的原始源码文件或驱动。参考链接本身不授予对相应项目的复制或再发布权。
