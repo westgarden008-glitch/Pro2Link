@@ -20,3 +20,14 @@
 • https://github.com/libsdl-org/SDL/blob/main/src/joystick/hidapi/SDL_hidapi_switch2.c
 
 本包不分发以上项目的原始源码文件或驱动。参考链接本身不授予对相应项目的复制或再发布权。
+
+1.7.0 设计参考
+• PRO2 手柄助手 v4.4.0 Ultra，了解蓝牙连接评估和电量档位的设计。未引入其程序、驱动或固件。
+  https://github.com/LeonChrome/XinHeLianSheng-Pro2-Bridge/tree/pro2-v4.4.0
+• 电量报告格式亦参考上列 Switch 2 Pro Manager 的电源信息说明。
+
+• 2.1.0 的按键位布局与左右震动数据格式参考 Switch 2 Pro Manager 的 ControllerState 和 HdRumble。许可见 licenses/Switch2ProManager.txt。
+
+• 2.1.0 震动频率字段资料参考 https://docs.rs/joy2-protocol/latest/joy2_protocol/rumble/ 。频率偏移在原有编码上实现。
+
+• 2.2.1 玩家指示灯的 8 字节数据格式参考 Switch2BTLink 的 switch2pro_core.py，4 字节格式参考 Switch 2 Pro Manager。项目链接与许可见上文。

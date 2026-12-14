@@ -1,11 +1,11 @@
-Pro2Link 1.6.0 个人免费使用与转发许可
+﻿Pro2Link 2.4.0 个人免费使用与转发许可
 发布仓库 https://github.com/westgarden008-glitch/Pro2Link
 
 适用范围
 本许可仅适用于发布者有权授权的 Pro2Link 原创部分。第三方材料分别适用各自的许可，详见「第三方说明.txt」和 licenses 目录。本许可不限制第三方许可、适用法律或 GitHub 服务条款已授予的权利，包括在 GitHub 上查看和复刻公开仓库的权利。
 
 允许的使用
-个人可为非商业目的免费下载、安装、运行、备份本软件，也可为本人使用而从源码编译。可以分享发布页链接，也可以免费转发发布者提供的完整、未经改动的 Pro2Link-1.6.0-with-notices.zip 原包，保留其中全部说明、源代码及许可文件。
+个人可为非商业目的免费下载、安装、运行、备份本软件，也可为本人使用而从源码编译。可以分享发布页链接，也可以免费转发发布者提供的完整、未经改动的 Pro2Link-2.4.0-with-notices.zip 原包，保留其中全部说明、源代码及许可文件。
 
 授权边界
 未经另行授权，不得将上述原创部分用于商业用途、售卖、收费提供下载或随付费产品捆绑分发。本许可不授予单独分发程序文件、重新打包或发布修改版本的权利。希望申请其他用途授权，请通过项目仓库联系发布者。
@@ -13,13 +13,13 @@ Pro2Link 1.6.0 个人免费使用与转发许可
 使用提示
 本软件按现状提供。不同设备、驱动和游戏的兼容性可能有所差异。请遵守适用法律及使用设备和软件时适用的协议。
 
-Pro2Link 1.6.0 Personal Use and Free Redistribution License
+Pro2Link 2.4.0 Personal Use and Free Redistribution License
 
 Scope
 These terms cover only original Pro2Link material that the publisher has the right to license. Third-party materials retain their respective licenses. See 第三方说明.txt and the licenses directory. Nothing here limits rights granted by third-party licenses, applicable law or the GitHub Terms of Service, including viewing and forking public repositories on GitHub.
 
 Permission
-Individuals may download, install, run and back up the software free of charge for personal, noncommercial use and may compile it for their own use. You may share the release link or redistribute the complete, unmodified Pro2Link-1.6.0-with-notices.zip archive provided by the publisher free of charge, keeping all documentation, source code and licenses intact.
+Individuals may download, install, run and back up the software free of charge for personal, noncommercial use and may compile it for their own use. You may share the release link or redistribute the complete, unmodified Pro2Link-2.4.0-with-notices.zip archive provided by the publisher free of charge, keeping all documentation, source code and licenses intact.
 
 Limits
 Commercial use, sale, paid downloads and bundling with paid products require separate permission for the original material covered here. This license does not grant permission to distribute the executable separately, repackage the software or publish modified versions. Contact the publisher through the project repository for other permissions.
